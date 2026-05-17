@@ -1,5 +1,6 @@
 pdfplumber
 python-docx
+PyMuPDF
 google-genai
 pydantic
 sentence-transformers
