@@ -1,0 +1,11 @@
+pdfplumber
+python-docx
+google-genai
+pydantic
+sentence-transformers
+torch
+torchvision
+scikit-learn
+streamlit
+numpy
+python-dotenv

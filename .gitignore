@@ -1,0 +1,12 @@
+# virtual environments
+venv/
+.venv/
+
+# dotenv file with secrets
+.env
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
